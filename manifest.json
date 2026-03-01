@@ -1,6 +1,6 @@
 {
-  "name": "Sreenithi",
-  "short_name": "Sreenithi",
+  "name": "Sreenethi",
+  "short_name": "Sreenethi",
   "description": "A puzzle game to restore memories",
   "start_url": "./index.html",
   "display": "standalone",
