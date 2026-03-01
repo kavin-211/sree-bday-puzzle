@@ -55,6 +55,7 @@ const ASSETS = [
 ];
 
 const BACKGROUND_IMAGES = [
+    'assets/images/stage_43.jpg',
     'assets/images/stage_1.jpg',
     'assets/images/stage_2.jpg',
     'assets/images/stage_3.jpg',
@@ -96,8 +97,8 @@ const BACKGROUND_IMAGES = [
     'assets/images/stage_39.jpg',
     'assets/images/stage_40.jpg',
     'assets/images/stage_41.jpg',
-    'assets/images/stage_42.jpg',
-    'assets/images/stage_43.jpg'
+    'assets/images/stage_42.jpg'
+    
 ];
 
 const CONFIG = {
