@@ -1,11 +1,6 @@
-# TODO - Puzzle Model Fixes
+# PWA Installation Fix Tasks
 
-## Task 1: Remove PNG/PDF buttons from levels panel ✅
-- [x] Edit script.js - remove PNG and PDF buttons from showLevelsModal()
-
-## Task: Fix level replay and unlocking issue ✅
-- [x] Add maxCompletedLevel to DB schema
-- [x] Add maxCompletedLevel to State
-- [x] Update checkWin() to only advance level when completing highest level
-- [x] Update showLevelsModal() to show levels based on maxCompletedLevel
-- [x] Update startGame() to use maxCompletedLevel properly
+- [x] Analyze the issue - PWA cannot be installed on device
+- [x] Update manifest.json - Add proper icon configuration with correct file paths
+- [x] Update sw.js - Fix asset references to use correct JPG files
+- [x] Update index.html - Add iOS-specific meta tags for PWA installation
