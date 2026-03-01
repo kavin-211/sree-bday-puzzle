@@ -524,6 +524,24 @@ th {
     opacity: 0.5;
 }
 
+/* Hide image for current level */
+.level-card.current .level-image {
+    display: none;
+}
+
+/* Lock icon for current level - positioned between title and play button */
+.level-card.current::after {
+    content: "🔒";
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 2rem;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.5));
+    pointer-events: none;
+    z-index: 1;
+}
+
 .level-actions {
     display: flex;
     justify-content: center;
