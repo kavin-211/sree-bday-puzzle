@@ -1,0 +1,20 @@
+{
+  "name": "Sreenithi",
+  "short_name": "Sreenithi",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1a0b1c",
+  "theme_color": "#1a0b1c",
+  "icons": [
+    {
+      "src": "assets/images/stage_3.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "assets/images/stage_3.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
